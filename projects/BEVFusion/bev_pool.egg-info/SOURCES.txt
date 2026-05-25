@@ -1,0 +1,14 @@
+README.md
+setup.py
+bev_pool.egg-info/PKG-INFO
+bev_pool.egg-info/SOURCES.txt
+bev_pool.egg-info/dependency_links.txt
+bev_pool.egg-info/not-zip-safe
+bev_pool.egg-info/top_level.txt
+bevfusion/ops/bev_pool/src/bev_pool.cpp
+bevfusion/ops/bev_pool/src/bev_pool_cuda.cu
+bevfusion/ops/voxel/src/scatter_points_cpu.cpp
+bevfusion/ops/voxel/src/scatter_points_cuda.cu
+bevfusion/ops/voxel/src/voxelization.cpp
+bevfusion/ops/voxel/src/voxelization_cpu.cpp
+bevfusion/ops/voxel/src/voxelization_cuda.cu

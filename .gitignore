@@ -1,0 +1,23 @@
+# 忽略数据集
+data/
+
+# 忽略模型权重和训练日志
+work_dirs/
+checkpoints/
+*.pth
+*.pt
+
+# 忽略大型数据文件和压缩包
+*.pkl
+*.bin
+*.tar
+*.zip
+*.rar
+
+# 忽略 Python 和 C++ 编译生成的缓存文件
+mmdet3d.egg-info/
+build/
+*.so
+*.o
+__pycache__/
+*.pyc
